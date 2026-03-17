@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+numpy-financial
+pandas
+httpx
+google-generativeai
+python-dotenv
